@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">MeteoVent</string>
+    <string name="nav_today">Aujourd\'hui</string>
+    <string name="nav_forecast">7 Jours</string>
+    <string name="nav_map">Carte</string>
+    <string name="nav_spots">Spots</string>
+
+    <string name="action_refresh">Actualiser</string>
+    <string name="action_my_location">Ma position</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_search_spot">Rechercher une ville ou un spot…</string>
+    <string name="action_add_spot">Ajouter aux spots</string>
+    <string name="action_delete_spot">Supprimer ce spot</string>
+
+    <string name="label_wind">Vent</string>
+    <string name="label_gusts">Rafales</string>
+    <string name="label_direction">Direction</string>
+    <string name="label_beaufort">Échelle de Beaufort</string>
+    <string name="label_feels_like">Ressenti %1$s</string>
+    <string name="label_hourly_wind">Évolution du vent (24h)</string>
+    <string name="label_activities">Conditions d\'activités</string>
+    <string name="label_weather_details">Pluie, Orage, Vagues &amp; Ciel</string>
+    <string name="label_atmosphere">Télémétrie atmosphérique</string>
+    <string name="label_rain">Pluie</string>
+    <string name="label_thunder_storm">Tonnerre &amp; Orage</string>
+    <string name="label_clouds">Nuages</string>
+    <string name="label_waves">Vagues &amp; Houle</string>
+    <string name="label_pressure">Pression</string>
+    <string name="label_humidity">Humidité</string>
+    <string name="label_uv">Indice UV</string>
+    <string name="label_visibility">Visibilité</string>
+    <string name="label_sun">Soleil</string>
+    <string name="label_offline_cache">Données en cache (hors ligne)</string>
+
+    <string name="label_forecast_title">Prévisions sur 7 jours</string>
+    <string name="label_map_title">Carte géographique</string>
+    <string name="label_spots_title">Spots enregistrés</string>
+    <string name="label_settings_title">Préférences &amp; Unités</string>
+    <string name="label_wind_unit">Unité de vent</string>
+    <string name="label_temp_unit">Unité de température</string>
+    <string name="label_theme_mode">Apparence</string>
+
+    <string name="error_network">Impossible de joindre le service météo. Vérifiez votre connexion.</string>
+    <string name="error_location_denied">Permission de localisation refusée. Vous pouvez rechercher un spot manuellement.</string>
+    <string name="error_location_unavailable">Position GPS indisponible pour le moment.</string>
+    <string name="empty_search_hint">Tapez au moins 2 lettres pour rechercher n\'importe quelle ville ou côte dans le monde.</string>
+</resources>

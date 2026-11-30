@@ -1,0 +1,6 @@
+{
+  "name": "MeteoVent",
+  "description": "Application météo et vent en temps réel avec boussole des vents, rafales, échelle de Beaufort, prévisions horaires et sur 7 jours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
