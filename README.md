@@ -100,6 +100,12 @@ MeteoVent/
 
 > Aucune clé API n'est requise : Open-Meteo et OpenStreetMap fonctionnent directement dès l'installation.
 
+### Télécharger l'APK directement depuis GitHub
+À chaque push sur `main`/`master` (ou via un lancement manuel), le workflow **Android CI** génère et publie l'APK :
+1. Ouvrez l'onglet **Actions** de votre dépôt GitHub.
+2. Cliquez sur la dernière exécution réussie (**Android CI**).
+3. En bas de la page, dans la section **Artifacts**, téléchargez **`MeteoVent-debug-apk`** puis installez le fichier `.apk` sur votre téléphone Android.
+
 ---
 
 ## 📄 Licence
