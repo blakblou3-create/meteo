@@ -104,7 +104,7 @@ MeteoVent/
 À chaque push sur `main`/`master` (ou via un lancement manuel), le workflow **Android CI** génère et publie l'APK :
 1. Ouvrez l'onglet **Actions** de votre dépôt GitHub.
 2. Cliquez sur la dernière exécution réussie (**Android CI**).
-3. En bas de la page, dans la section **Artifacts**, téléchargez **`MeteoVent-debug-apk`** puis installez le fichier `.apk` sur votre téléphone Android.
+3. En bas de la page, dans la section **Artifacts**, téléchargez **`meteo24-24-debug-apk`** puis installez le fichier `.apk` sur votre téléphone Android.
 
 ---
 
