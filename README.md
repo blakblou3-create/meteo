@@ -1,4 +1,4 @@
-# MeteoVent 🌬️🌊
+# météo24/24 🌬️🌊
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
 ![Language](https://img.shields.io/badge/Kotlin-2.x-7F52FF?logo=kotlin&logoColor=white)
@@ -6,7 +6,7 @@
 ![MinSDK](https://img.shields.io/badge/Min%20SDK-24-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**MeteoVent** est une application Android moderne dédiée au suivi du **vent, de la météo, des vagues et des conditions orageuses** en temps réel, développée en **Kotlin** et **Jetpack Compose (Material Design 3)**.
+**météo24/24** est une application Android moderne dédiée au suivi du **vent, de la météo, des vagues et des conditions orageuses** en temps réel, développée en **Kotlin** et **Jetpack Compose (Material Design 3)**.
 
 ---
 

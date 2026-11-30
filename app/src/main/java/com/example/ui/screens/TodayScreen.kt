@@ -261,7 +261,7 @@ private fun SpotHeaderBar(
                 )
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = activeSpot?.name ?: "MeteoVent",
+                        text = activeSpot?.name ?: "météo24/24",
                         style = MaterialTheme.typography.headlineMedium,
                         color = MaterialTheme.colorScheme.onBackground,
                         maxLines = 1,
